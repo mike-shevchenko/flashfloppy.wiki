@@ -126,16 +126,14 @@ cable (some wires can be unused) with IDC-20 connector on the
 controller's side, and IDC-34 on the Gotek side, with the wires arranged
 as shown in the diagrams below.
 
-Controller side, view to the pins at the Controller:
 ```
+Controller side, view to the pins at the Controller:
 -----------------------------------------  
 |PH0 PH1 PH2 PH3 WRQ  .  DE  RD  WR  WRP|  
 |GND GND GND GND  .  +5   .   .   .   . |  
 --------^----------___--------------^----
-```
 
 Gotek side, view to the pins at Gotek:
-```
 -----------------       ---------------------------------------------------------------------
 | .   .   .  +5 |       | .  PH0  .   .  DE   .   .  PH1 PH2 PH3 WR  WRQ  .  WRP RD   .   . |
 =======---=======       | .   .   .  GND GND GND GND  .   .   .   .   .   .   .   .   .   . |
@@ -156,17 +154,15 @@ FDC's tail pins into the female connector on the cable, and crimping
 both sides of the ribbon cable. The edge pairs of FDC's tail pins can be
 soldered short to prevent misalignment when mating.
 
-Controller side, view to the tail pins of the connector on the cable:
 ```
+Controller side, view to the tail pins of the connector on the cable:
  _-------------------------------------_  
 |GND  .   .  PH0 PH1 PH2 PH3 +5   .   . |
 | .   .   .   .   .   .   .   .   .   . |
 |RD  WPR  .  WRQ  .   .   .  DE  WR  GND|
 -----------------------------------------
-```
 
 Gotek side, view to the pins at Gotek:
-```
 -----------------       ---------------------------------------------------------------------
 | .   .   .  +5 |       | .  PH0  .   .  DE   .   .  PH1 PH2 PH3 WR  WRQ  .  WRP RD   .   . |
 =======---=======       | .   .   .  GND GND  .   .   .   .   .   .   .   .   .   .   .   . |
